@@ -1,0 +1,83 @@
+{
+  "manifest_version": 1,
+  "type": "WebApp",
+  "meta": {
+    "name": "Valorant Tracker",
+    "version": "1.0.0.0",
+    "minimum-overwolf-version": "0.195.0",
+    "author": "daiViis - David Cit",
+    "icon": "icon.png",
+    "icon_gray": "icon_gray.png",
+    "launcher_icon": "icon.ico",
+    "description": "Valorant match tracking and Discord Rich Presence integration."
+  },
+  "permissions": [
+    "Extensions",
+    "Streaming",
+    "Profile",
+    "GameInfo"
+  ],
+  "data": {
+    "start_window": "background",
+    "windows": {
+      "background": {
+        "file": "dist/background.html",
+        "is_background_page": true,
+        "transparent": true,
+        "resizable": false,
+        "show_in_taskbar": false,
+        "grab_keyboard_focus": false
+      },
+      "desktop": {
+        "file": "dist/desktop/index.html",
+        "transparent": true,
+        "resizable": false,
+        "use_os_windowing": true,
+        "show_in_taskbar": true,
+        "size": {
+          "width": 1000,
+          "height": 650
+        }
+      },
+      "tracker_data_center": {
+        "file": "dist/tracker_data_center/index.html",
+        "transparent": true,
+        "resizable": true,
+        "use_os_windowing": true,
+        "show_in_taskbar": true,
+        "size": {
+          "width": 1200,
+          "height": 800
+        },
+        "min_size": {
+          "width": 1000,
+          "height": 700
+        }
+      },
+      "post_match": {
+        "file": "dist/post_match/index.html",
+        "transparent": true,
+        "resizable": true,
+        "use_os_windowing": true,
+        "show_in_taskbar": true,
+        "size": {
+          "width": 1200,
+          "height": 800
+        },
+        "min_size": {
+          "width": 800,
+          "height": 600
+        }
+      }
+    },
+    "game_events": [
+      21640
+    ],
+    "game_targeting": {
+      "type": "dedicated",
+      "game_ids": [
+        21640
+      ]
+    }
+  }
+}

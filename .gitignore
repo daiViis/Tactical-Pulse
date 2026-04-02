@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.turbo/
+.env
+.env.local
+backend/.env
+backend/.env.local
